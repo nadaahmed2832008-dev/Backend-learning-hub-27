@@ -6,7 +6,7 @@
 // ---------- 1️⃣ Sync vs Async — Why Bother? ----------
 
 // Blocking version
-/*function cookRice(){
+function cookRice(){
    console.log("Rice starting...");
    for(let i=0; i<=1e9; i++){}
    console.log("Rice Done!");
@@ -23,10 +23,10 @@ function cookRiceAsync(){
    } , 2000);
 }
 cookRiceAsync();
-console.log("Am Farouk yells at the next customer");*/
+console.log("Am Farouk yells at the next customer");
 
 // ---------- 2️⃣ Callbacks — The Rice Guy Finally Calls Back ----------
-/*function orderRice(callback: (messege:string) => void){
+function orderRice(callback: (messege:string) => void){
    console.log("Calling the rice supplier...");
    setTimeout(()=>{
       callback("Rice delivered!");
@@ -35,7 +35,7 @@ console.log("Am Farouk yells at the next customer");*/
 orderRice((message) =>{
    console.log(message);
 });
-console.log("Am Farouk keeps serving customers while waiting");*/
+console.log("Am Farouk keeps serving customers while waiting");
 
 
 
@@ -44,7 +44,7 @@ console.log("Am Farouk keeps serving customers while waiting");*/
 
 // ---------- 3️⃣ Promises — Promising the Customer Their Order ----------
 
-/*const koshariOrder = new Promise((resolve, reject) => {
+const koshariOrder = new Promise((resolve, reject) => {
    setTimeout(() =>{
       console.log("Order Ready!");
    }, 2000);
@@ -60,7 +60,7 @@ const sauceOrder = new Promise((resolve , reject) =>{
 });
 sauceOrder.catch((error) => {
    console.log(error);
-});*/
+});
 
 
 
